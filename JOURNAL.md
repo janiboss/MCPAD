@@ -3,7 +3,7 @@ title: "Macropad"
 github: "https://github.com/janiboss/MCPAD"
 description: "Personal Macropad for my PC with 10 buttons.\n"
 created_at: "2026-12-06"
-total_time: "5h"
+total_time: "5h 6m"
 ---
 
 # December 6, 2026: Planned, Made the Schematic and routed the PCB
@@ -24,3 +24,13 @@ I imported the PCB in OnShape and designed from that an outer shell to print wit
 ![](https://fabricate.hackclub-assets.com/7507273f597aa5e2fbff542b7265af2f179ee59111fbc094d96464daa38c9f8a/image-webp/shell.png)
 
 **Total time spent: 2h**
+
+# December 10, 2026: Answer for Reviewer
+
+I rewrote the README, that was my fault.
+The PCB has no flaws. It doenst need a extern power input, because everythin becomes power over the ESP, which is connected per USB-Cable with my computer and gets power over it. Everythin is connected to GND, because I designed a copper pour on both sides of the PCB, so there is no need for extra GND traces, as the whole PCB acts as GND. The same with the switches. The PCB doesnt need extra mountin holes, because in my printed shell, the switches get clicked in and hold the pcb in place. 
+I'm sorry for the misunaderstanding, should have made my decisions clearer :)
+![](https://fabricate.hackclub-assets.com/974fbc10a8953ae7346281ae4cd67c608fd00d4433776d6e16d55e84ef2e036f/image-png/image.png)
+The red in picture is the copper GND pour.
+
+**Total time spent: 6m**

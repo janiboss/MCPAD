@@ -1,3 +1,8 @@
+I have built a 1ß-key macropad for my PC, built around an ESP-S2 Mini and is connected per USB, which also acts as the power source.
+I built it, because i dont like keyboard shortcuts. I just want to press one button and everything works, like it should
+
+The macropad has 10 switches in two rows of five. Each switch connects one GPIO pin of the ESP32-S2 Mini to GND. The module is powered by, and connected to, the PC through its own USB-C port. The firmware uses the internal pull-up resistors (`INPUT_PULLUP`), so pressing a key pulls its pin low. It debounces the key and sends a command over USB serial. Some keys also have a long-press action, and the volume keys auto-repeat while held. Python scripts in `Code/Python` receive these commands on the PC and run the actions, such as muting the mic, switching the audio output, controlling Spotify, media keys, taking a screenshot and locking the PC. The case is a 3D-printed shell that I designed in Onshape around the PCB.
+
 <img width="851" height="910" alt="image" src="https://github.com/user-attachments/assets/3fe8546f-a0c8-4e18-9a57-e8b0c66e3262" />
 <img width="1234" height="678" alt="shell" src="https://github.com/user-attachments/assets/233fa157-ace8-4768-ab4d-4e1e2be0d77c" />
 <img width="408" height="442" alt="shematicimage" src="https://github.com/user-attachments/assets/7c7c322d-08fb-4caf-ab21-81f450885837" />
