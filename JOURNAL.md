@@ -3,7 +3,7 @@ title: "Macropad"
 github: "https://github.com/janiboss/MCPAD"
 description: "Personal Macropad for my PC with 10 buttons.\n"
 created_at: "2026-12-06"
-total_time: "5h 6m"
+total_time: "5h 12m"
 ---
 
 # December 6, 2026: Planned, Made the Schematic and routed the PCB
@@ -32,5 +32,14 @@ The PCB has no flaws. It doenst need a extern power input, because everythin bec
 I'm sorry for the misunaderstanding, should have made my decisions clearer :)
 ![](https://fabricate.hackclub-assets.com/974fbc10a8953ae7346281ae4cd67c608fd00d4433776d6e16d55e84ef2e036f/image-png/image.png)
 The red in picture is the copper GND pour.
+
+**Total time spent: 6m**
+
+# December 13, 2026: Press fitted switches 
+
+The PCB is going to hold in the enclosure by fit pressing the switches in place, like in the picture: The holes for the switches are exactly 14x 14mm wide so that they hold them title 
+
+![](https://fabricate.hackclub-assets.com/78bb0159398e8321df8af5aae22863da2b09a997c7ffcc1bea46980b2bc1afd6/image-jpeg/image.jpg)
+![](https://fabricate.hackclub-assets.com/8b2e7e16251910dce8a48c10f6a7b8c59fb420d99e25a6a797f67eae793ce039/image-jpeg/image.jpg)
 
 **Total time spent: 6m**
