@@ -37,7 +37,7 @@ The red in picture is the copper GND pour.
 
 # December 13, 2026: Press fitted switches 
 
-The PCB is going to hold in the enclosure by fit pressing the switches in place, like in the picture: The holes for the switches are exactly 14x 14mm wide so that they hold them title 
+The PCB is going to hold in the enclosure by fit pressing the switches in place, like in the picture: The holes for the switches are exactly 14x 14mm wide so that they hold them tightly 
 
 ![](https://fabricate.hackclub-assets.com/78bb0159398e8321df8af5aae22863da2b09a997c7ffcc1bea46980b2bc1afd6/image-jpeg/image.jpg)
 ![](https://fabricate.hackclub-assets.com/8b2e7e16251910dce8a48c10f6a7b8c59fb420d99e25a6a797f67eae793ce039/image-jpeg/image.jpg)
